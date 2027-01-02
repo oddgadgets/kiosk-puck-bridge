@@ -11,7 +11,7 @@ configuration:
     description: Lower if Kiosks win too often, raise if pucks do. Restart after saving.
   mode:
     name: Mode
-    description: "bridge: take part. observe: only log what Kiosks hear."
+    description: "bridge: the Kiosks take part. observe: try it out first; it only writes to the log what the Kiosks hear."
   virtual_puck_port:
     name: Virtual puck port
-    description: Only if mDNS does not work.
+    description: Leave empty. Set one only if Home Assistant doesn't find the virtual puck by itself.

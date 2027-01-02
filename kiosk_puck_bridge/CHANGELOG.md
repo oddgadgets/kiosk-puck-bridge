@@ -1,3 +1,7 @@
+## 0.3.6
+
+- Plainer hints for Mode and the virtual puck port.
+
 ## 0.3.5
 
 - Settings have readable names, and the docs page is shorter.
